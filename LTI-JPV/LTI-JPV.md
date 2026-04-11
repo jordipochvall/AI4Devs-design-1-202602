@@ -1,88 +1,103 @@
-# LTI - The AI-Native Applicant Tracking System
+# LTI - El Sistema de Seguimiento de Candidatos con IA Nativa
 
 ---
 
-## 1. Product Description
+## 1. Descripcion del Producto
 
-### 1.1 Overview
+### 1.1 Vision General
 
-**LTI** (Leading Talent Intelligence) is a next-generation Applicant Tracking System built from the ground up with artificial intelligence at its core. Unlike legacy ATS platforms that bolt AI features onto decades-old architectures, LTI reimagines the entire recruitment workflow around three pillars: **intelligent automation**, **real-time collaboration**, and **data-driven decision-making**.
+**LTI** (Leading Talent Intelligence) es un Sistema de Seguimiento de Candidatos (ATS) de nueva generacion con inteligencia artificial en su nucleo. Reimagina el flujo de contratacion en torno a tres pilares: **automatizacion inteligente**, **colaboracion en tiempo real** y **toma de decisiones basada en datos**.
 
-LTI covers the full hiring lifecycle: job creation, multi-channel publishing, application intake, AI-powered screening, collaborative evaluation, interview scheduling, and offer management — all within a single, modern platform.
+El flujo principal comienza cuando un reclutador **crea un puesto** con preguntas deal-breaker y lo **publica simultaneamente** en multiples portales de empleo y redes sociales. Al llegar las candidaturas, una **criba rapida** filtra automaticamente por criterios clave (salario, modalidad, disponibilidad) antes de invertir en analisis. Los candidatos que superan la criba pasan al **cribado IA**, donde el sistema **parsea los CVs, puntua y clasifica** automaticamente. Reclutadores y hiring managers **evaluan de forma colaborativa** en tiempo real mediante scorecards estructurados. Los candidatos aprobados pasan a la fase de **entrevistas**, donde el sistema coordina disponibilidades y programa reuniones automaticamente. Finalmente, se gestiona la **oferta y contratacion**, con trazabilidad completa en cada etapa del proceso.
 
-### 1.2 Added Value
+### 1.2 Valor Anadido
 
-| Dimension | Traditional ATS | LTI |
+| Dimension | ATS Tradicional | LTI |
 |---|---|---|
-| **Screening** | Manual resume review (hours/days) | AI scores and ranks candidates in seconds |
-| **Collaboration** | Email chains, spreadsheets, meetings | Real-time shared workspaces with live evaluation |
-| **Scheduling** | Back-and-forth emails | Intelligent auto-scheduling with calendar integration |
-| **Bias** | Unstructured, subjective evaluations | Structured scorecards with AI-assisted anonymization |
-| **Candidate Experience** | Black-box status, slow responses | Transparent tracking, chatbot assistance, fast feedback |
-| **Analytics** | Static reports generated manually | Real-time dashboards with predictive insights |
+| **Criba Deal-Breaker** | Candidatos incompatibles avanzan hasta fases finales, perdiendo tiempo de ambas partes | Preguntas eliminatorias automaticas antes del analisis; descarte inmediato con feedback transparente |
+| **Cribado IA** | Revision manual de CVs (horas/dias) | La IA puntua y clasifica candidatos en segundos |
+| **Colaboracion** | Cadenas de emails, hojas de calculo, reuniones | Espacios de trabajo compartidos en tiempo real con evaluacion en vivo |
+| **Programacion** | Intercambio de emails ida y vuelta | Auto-programacion inteligente con integracion de calendario |
+| **Sesgo** | Evaluaciones desestructuradas y subjetivas | Scorecards estructurados con anonimizacion asistida por IA |
+| **Experiencia del Candidato** | Estado opaco, respuestas lentas | Seguimiento transparente, chatbot de asistencia, feedback rapido |
+| **Analitica** | Informes estaticos generados manualmente | Dashboards en tiempo real con insights predictivos |
 
-### 1.3 Competitive Advantages
+### 1.3 Ventajas Competitivas
 
-1. **AI-Native Architecture**: Every workflow — from screening to scheduling — is enhanced by AI models purpose-built for recruitment. This is not a feature; it's the foundation.
+1. **Arquitectura IA-Nativa**: Cada flujo de trabajo — desde el cribado hasta la programacion — esta mejorado por modelos de IA disenados especificamente para seleccion de personal. No es una funcionalidad; es la base.
 
-2. **Real-Time Collaborative Hiring**: Inspired by tools like Figma and Notion, LTI enables recruiters and hiring managers to evaluate candidates simultaneously with live cursors, comments, and instant score aggregation.
+2. **Contratacion Colaborativa en Tiempo Real**: Inspirado en herramientas como Figma y Notion, LTI permite que reclutadores y responsables de contratacion evaluen candidatos simultaneamente con cursores en vivo, comentarios e agregacion instantanea de puntuaciones.
 
-3. **Intelligent Pipeline Automation**: Configurable automation rules at every pipeline stage. Candidates can be auto-screened, auto-advanced, auto-rejected (with personalized feedback), and auto-scheduled — without human intervention for routine decisions.
+3. **Automatizacion Inteligente del Pipeline**: Reglas de automatizacion configurables en cada etapa del pipeline. Los candidatos pueden ser cribados, avanzados, rechazados (con feedback personalizado) y programados automaticamente — sin intervencion humana para decisiones rutinarias.
 
-4. **Bias-Reduced Hiring**: Structured evaluation criteria, AI-powered anonymization of identifying details, and diversity analytics ensure hiring decisions are based on merit.
+4. **Contratacion con Sesgo Reducido**: Criterios de evaluacion estructurados, anonimizacion de datos identificativos asistida por IA, y analitica de diversidad garantizan que las decisiones de contratacion se basen en el merito.
 
-5. **Open Integration Ecosystem**: Native connectors to 50+ job boards, calendar systems, HRIS platforms, and communication tools, plus a developer-friendly API for custom integrations.
+5. **Ecosistema de Integraciones Abierto**: Conectores nativos con mas de 50 portales de empleo, sistemas de calendario, plataformas HRIS y herramientas de comunicacion, ademas de una API amigable para desarrolladores para integraciones personalizadas.
 
 ---
 
-## 2. Main Functions
+## 2. Funciones Principales
 
-### 2.1 Job Management & Multi-Channel Distribution
+### 2.1 Gestion de Puestos y Distribucion Multicanal
 
-- Create job positions with rich descriptions, requirements, and salary ranges
-- AI-assisted job description generation and optimization (inclusive language, SEO)
-- One-click publishing to multiple job boards (LinkedIn, Indeed, Glassdoor, etc.), company career page, and social media
-- Track performance per channel (views, applications, quality)
+- Creacion de puestos con descripciones detalladas, requisitos y rangos salariales
+- Generacion y optimizacion de descripciones de puesto asistida por IA (lenguaje inclusivo, SEO)
+- Publicacion con un clic en multiples portales de empleo (LinkedIn, Indeed, Glassdoor, etc.), pagina de carreras de la empresa y redes sociales
+- Seguimiento de rendimiento por canal (visualizaciones, candidaturas, calidad)
 
-### 2.2 AI-Powered Candidate Screening & Ranking
+### 2.2 Criba Rapida por Criterios Deal-Breaker
 
-- Automatic resume parsing (PDF, DOCX, LinkedIn profiles)
-- AI scoring: candidates ranked by fit against job requirements
-- AI-generated candidate summaries highlighting strengths, gaps, and risks
-- Configurable screening criteria with weight adjustments
-- Duplicate candidate detection across positions
+Antes de invertir tiempo en el analisis completo del CV, LTI filtra candidatos mediante preguntas eliminatorias sobre criterios clave (expectativa salarial, modalidad de trabajo, disponibilidad de incorporacion, permiso de trabajo, etc.). El comportamiento se adapta segun el canal de origen:
 
-### 2.3 Collaborative Hiring Pipeline
+| Canal de origen | Comportamiento |
+|---|---|
+| **Career page de LTI** | Cuestionario eliminatorio integrado en el formulario de candidatura, antes de subir el CV |
+| **LinkedIn / Indeed** (con soporte de screening questions) | Las preguntas deal-breaker se sincronizan automaticamente al publicar la oferta; las respuestas se importan con la candidatura |
+| **Plataformas sin soporte de preguntas** | Al recibir la candidatura, se envia automaticamente un cuestionario breve por email/SMS. La candidatura queda en estado "Pendiente de criba" hasta que el candidato responda |
 
-- Visual Kanban-style pipeline with customizable stages per position
-- Real-time candidate evaluation: recruiters and hiring managers score and comment simultaneously
-- Structured scorecard templates with configurable criteria
-- @mentions, threaded discussions, and shared notes on candidate profiles
-- Consensus view: aggregated scores with agreement/disagreement indicators
+- Preguntas eliminatorias configurables por puesto (3-5 criterios deal-breaker)
+- Descarte automatico con feedback transparente al candidato si no cumple criterios minimos
+- Override manual del reclutador para excepciones justificadas
 
-### 2.4 Automated Interview Scheduling
+### 2.3 Cribado y Clasificacion de Candidatos con IA
 
-- Calendar integration (Google Calendar, Microsoft Outlook, Calendly)
-- AI suggests optimal time slots based on interviewer availability and candidate preferences
-- Automated email/SMS invitations with video conferencing links
-- Panel interview coordination across multiple interviewers
-- Automatic reminders and rescheduling flow
+- Parsing automatico de CVs (PDF, DOCX, perfiles de LinkedIn)
+- Puntuacion IA: candidatos clasificados por ajuste a los requisitos del puesto
+- Resumenes de candidatos generados por IA destacando fortalezas, carencias y riesgos
+- Criterios de cribado configurables con ajuste de ponderaciones
+- Deteccion de candidatos duplicados entre posiciones
 
-### 2.5 Analytics & Reporting Dashboard
+### 2.4 Pipeline de Contratacion Colaborativo
 
-- Real-time KPIs: time-to-hire, cost-per-hire, pipeline velocity, source effectiveness
-- Diversity and inclusion metrics
-- Recruiter performance tracking
-- Predictive analytics: likelihood of candidate acceptance, projected time-to-fill
-- Custom report builder with export capabilities
+- Pipeline visual estilo Kanban con etapas personalizables por posicion
+- Evaluacion de candidatos en tiempo real: reclutadores y managers puntuan y comentan simultaneamente
+- Plantillas de scorecards estructurados con criterios configurables
+- @menciones, hilos de discusion y notas compartidas en los perfiles de candidatos
+- Vista de consenso: puntuaciones agregadas con indicadores de acuerdo/desacuerdo
 
-### 2.6 Candidate Relationship Management (CRM)
+### 2.5 Programacion Automatizada de Entrevistas
 
-- Talent pool management for passive candidates
-- Automated nurture campaigns (email sequences)
-- Candidate portal with application status transparency
-- AI chatbot for candidate FAQs and pre-screening
-- Feedback collection from rejected candidates
+- Integracion con calendarios (Google Calendar, Microsoft Outlook, Calendly)
+- La IA sugiere franjas horarias optimas segun la disponibilidad de los entrevistadores y las preferencias del candidato
+- Invitaciones automatizadas por email/SMS con enlaces de videoconferencia
+- Coordinacion de entrevistas en panel con multiples entrevistadores
+- Recordatorios automaticos y flujo de reprogramacion
+
+### 2.6 Dashboard de Analitica e Informes
+
+- KPIs en tiempo real: time-to-hire, coste por contratacion, velocidad del pipeline, efectividad por fuente
+- Metricas de diversidad e inclusion
+- Seguimiento del rendimiento de reclutadores
+- Analitica predictiva: probabilidad de aceptacion del candidato, tiempo estimado de cobertura
+- Constructor de informes personalizado con capacidad de exportacion
+
+### 2.7 Gestion de Relaciones con Candidatos (CRM)
+
+- Gestion de talent pool para candidatos pasivos
+- Campanas de nurturing automatizadas (secuencias de email)
+- Portal del candidato con transparencia del estado de la candidatura
+- Chatbot con IA para preguntas frecuentes y pre-cribado
+- Recopilacion de feedback de candidatos rechazados
 
 ---
 
@@ -90,43 +105,46 @@ LTI covers the full hiring lifecycle: job creation, multi-channel publishing, ap
 
 ```
 +---------------------+---------------------+---------------------+---------------------+---------------------+
-|   PROBLEM           |   SOLUTION          |   UNIQUE VALUE      |  UNFAIR ADVANTAGE   |  CUSTOMER SEGMENTS  |
-|                     |                     |   PROPOSITION       |                     |                     |
-| 1. Manual screening | 1. AI-powered auto- |                     | - Proprietary AI    | - Mid-market         |
-|    is slow and      |    screening and    | "Hire 50% faster    |   models trained    |   companies          |
-|    inconsistent     |    ranking          |  with AI that        |   on hiring outcome |   (50-500 employees) |
-|                     |                     |  thinks like your   |   data              |                     |
-| 2. Fragmented       | 2. Real-time shared |  best recruiter"    |                     | - Enterprise HR      |
-|    collaboration    |    evaluation       |                     | - Real-time collab  |   departments        |
-|    between HR and   |    workspaces       | The first ATS where |   engine (hard to   |   (500+ employees)   |
-|    hiring managers  |                     | AI and humans       |   replicate)        |                     |
-|                     | 3. Configurable     | collaborate in      |                     | - Recruitment        |
-| 3. Poor candidate   |    automation       | real time to make   | - Network effects   |   agencies           |
-|    experience with  |    pipelines with   | better hiring       |   from shared       |                     |
-|    no transparency  |    AI triggers      | decisions, faster   |   evaluation data   |                     |
-|                     |                     |                     |                     |                     |
+|   PROBLEMA          |   SOLUCION          |   PROPUESTA DE      |  VENTAJA            |  SEGMENTOS DE       |
+|                     |                     |   VALOR UNICA       |  COMPETITIVA        |  CLIENTES           |
+| 1. El cribado       | 1. Auto-cribado y   |                     | - Modelos de IA     | - Empresas medianas |
+|    manual es lento  |    clasificacion    | "Contrata un 50%    |   propietarios      |   (50-500           |
+|    e inconsistente  |    con IA           |  mas rapido con IA  |   entrenados con    |    empleados)       |
+|                     |                     |  que piensa como    |   datos de          |                     |
+| 2. Colaboracion     | 2. Espacios de      |  tu mejor           |   resultados de     | - Departamentos     |
+|    fragmentada      |    evaluacion       |  reclutador"        |   contratacion      |   de RRHH de        |
+|    entre RRHH y     |    compartidos en   |                     |                     |   grandes empresas  |
+|    managers         |    tiempo real      | El primer ATS donde | - Motor de          |   (500+ empleados)  |
+|                     |                     | IA y humanos        |   colaboracion en   |                     |
+| 3. Mala experiencia | 3. Pipelines de     | colaboran en        |   tiempo real       | - Agencias de       |
+|    del candidato    |    automatizacion   | tiempo real para    |   (dificil de       |   seleccion         |
+|    sin transparencia|    con triggers IA  | tomar mejores       |   replicar)         |                     |
+|                     |                     | decisiones de       |                     |                     |
+|                     |                     | contratacion        | - Efectos de red    |                     |
+|                     |                     |                     |   de datos de       |                     |
+|                     |                     |                     |   evaluacion        |                     |
 +---------------------+---------------------+---------------------+---------------------+---------------------+
-|   KEY METRICS                             |   CHANNELS                                                      |
+|   METRICAS CLAVE                          |   CANALES                                                       |
 |                                           |                                                                 |
-| - Time-to-hire (target: 50% reduction)    | - Direct B2B sales team                                         |
-| - AI screening accuracy (>90%)            | - Product-led growth (free tier for < 5 positions)              |
-| - User adoption rate (DAU/MAU > 60%)      | - Content marketing & SEO (HR thought leadership)               |
-| - NPS > 50                                | - Partnerships with HR consultancies                            |
-| - Monthly recurring revenue (MRR)         | - Integration marketplace (exposure through partner platforms)  |
+| - Time-to-hire (objetivo: reduccion 50%)  | - Equipo de ventas B2B directo                                  |
+| - Precision del cribado IA (>90%)         | - Crecimiento product-led (tier gratuito para < 5 posiciones)   |
+| - Tasa de adopcion (DAU/MAU > 60%)        | - Marketing de contenidos y SEO (liderazgo de opinion en RRHH)  |
+| - NPS > 50                                | - Partnerships con consultorias de RRHH                         |
+| - Ingresos recurrentes mensuales (MRR)    | - Marketplace de integraciones (exposicion via partners)        |
 |                                           |                                                                 |
 +-------------------------------------------+-----------------------------------------------------------------+
-|   COST STRUCTURE                          |   REVENUE STREAMS                                               |
+|   ESTRUCTURA DE COSTES                    |   FUENTES DE INGRESOS                                           |
 |                                           |                                                                 |
-| - Cloud infrastructure (AWS/GCP)          | - SaaS subscription (tiered: Starter/Professional/Enterprise)   |
-| - AI/ML compute and model training        | - Premium AI features (advanced screening, predictive analytics)|
-| - Engineering team (60% of budget)        | - API access for third-party integrations                       |
-| - Sales & marketing (25%)                 | - Implementation & onboarding services                          |
-| - Customer success & support (15%)        | - Data insights marketplace (anonymized industry benchmarks)    |
+| - Infraestructura cloud (AWS/GCP)         | - Suscripcion SaaS (niveles: Starter/Professional/Enterprise)   |
+| - Computacion IA/ML y entrenamiento       | - Funciones IA premium (cribado avanzado, analitica predictiva) |
+| - Equipo de ingenieria (60% del budget)   | - Acceso API para integraciones de terceros                     |
+| - Ventas y marketing (25%)                | - Servicios de implementacion y onboarding                      |
+| - Customer success y soporte (15%)        | - Marketplace de datos (benchmarks anonimizados del sector)     |
 |                                           |                                                                 |
 +-------------------------------------------+-----------------------------------------------------------------+
 ```
 
-### Lean Canvas Diagram (Visual)
+### Diagrama Lean Canvas (Visual)
 
 ```mermaid
 block-beta
@@ -134,237 +152,250 @@ block-beta
     
     block:problems:1
         columns 1
-        A["PROBLEM"]
-        B["1. Manual screening\nis slow"]
-        C["2. Fragmented\ncollaboration"]
-        D["3. Poor candidate\nexperience"]
+        A["PROBLEMA"]
+        B["1. Cribado manual\nes lento"]
+        C["2. Colaboracion\nfragmentada"]
+        D["3. Mala experiencia\ndel candidato"]
     end
     
     block:solution:1
         columns 1
-        E["SOLUTION"]
-        F["1. AI auto-screening\n& ranking"]
-        G["2. Real-time shared\nevaluation"]
-        H["3. Automation\npipelines"]
+        E["SOLUCION"]
+        F["1. Auto-cribado y\nclasificacion con IA"]
+        G["2. Evaluacion\ncompartida en\ntiempo real"]
+        H["3. Pipelines de\nautomatizacion"]
     end
     
     block:uvp:1
         columns 1
-        I["UNIQUE VALUE\nPROPOSITION"]
-        J["Hire 50% faster\nwith AI that thinks\nlike your best\nrecruiter"]
+        I["PROPUESTA DE\nVALOR UNICA"]
+        J["Contrata un 50%\nmas rapido con IA\nque piensa como\ntu mejor reclutador"]
     end
     
     block:advantage:1
         columns 1
-        K["UNFAIR\nADVANTAGE"]
-        L["Proprietary AI\nmodels + real-time\ncollab engine"]
+        K["VENTAJA\nCOMPETITIVA"]
+        L["Modelos IA\npropietarios + motor\nde colaboracion\nen tiempo real"]
     end
     
     block:segments:1
         columns 1
-        M["CUSTOMER\nSEGMENTS"]
-        N["Mid-market\ncompanies"]
-        O["Enterprise HR"]
-        P["Recruitment\nagencies"]
+        M["SEGMENTOS DE\nCLIENTES"]
+        N["Empresas\nmedianas"]
+        O["RRHH de\ngrandes empresas"]
+        P["Agencias de\nseleccion"]
     end
 ```
 
 ---
 
-## 4. Main Use Cases
+## 4. Casos de Uso Principales
 
-### 4.1 Use Case 1: AI-Powered Candidate Screening
+### 4.1 Caso de Uso 1: Cribado de Candidatos con IA
 
-**Actor**: Recruiter
+**Actor**: Reclutador
 
-**Description**: A recruiter publishes a job position and the system automatically receives, parses, scores, and ranks incoming applications using AI, presenting a prioritized shortlist for human review.
+**Descripcion**: Un reclutador publica un puesto de trabajo con preguntas eliminatorias configuradas. El sistema criba candidatos por criterios deal-breaker antes de invertir en el analisis completo, y despues puntua y clasifica automaticamente con IA las candidaturas que superan la criba, presentando una lista priorizada para revision humana.
 
-**Preconditions**:
-- Recruiter is authenticated and has an active company account
-- Job position has been created with requirements defined
+**Precondiciones**:
+- El reclutador esta autenticado y tiene una cuenta de empresa activa
+- El puesto ha sido creado con requisitos definidos y preguntas eliminatorias configuradas (ej. rango salarial, modalidad de trabajo, disponibilidad)
 
-**Main Flow**:
-1. Recruiter publishes the job position to selected channels
-2. System distributes the posting to configured job boards and career page
-3. Candidates submit applications (resume + cover letter)
-4. System parses resumes and extracts structured data
-5. AI engine scores each candidate against job requirements
-6. AI generates a summary for each candidate (strengths, gaps, risks)
-7. System presents ranked candidate list to recruiter
-8. Recruiter reviews AI recommendations and moves candidates to next stage or rejects
+**Flujo Principal**:
+1. El reclutador configura las preguntas deal-breaker del puesto y publica en los canales seleccionados
+2. El sistema distribuye la oferta a los portales de empleo configurados (sincronizando preguntas en plataformas que lo soporten) y la pagina de empleo
+3. Los candidatos responden las preguntas eliminatorias y envian su candidatura
+4. El sistema evalua las respuestas deal-breaker automaticamente
+5. Si el candidato no cumple criterios minimos → descarte automatico con feedback transparente
+6. Si supera la criba → el sistema parsea el CV y extrae datos estructurados
+7. El motor de IA puntua a cada candidato frente a los requisitos del puesto
+8. La IA genera un resumen de cada candidato (fortalezas, carencias, riesgos)
+9. El sistema presenta la lista de candidatos clasificada al reclutador
+10. El reclutador revisa las recomendaciones de la IA y mueve candidatos a la siguiente etapa o los rechaza
 
-**Alternative Flows**:
-- 4a. Resume parsing fails → System flags for manual data entry
-- 6a. AI confidence score is low → Candidate flagged for manual review
-- 8a. Recruiter disagrees with AI score → Feedback loop to improve model
+**Flujos Alternativos**:
+- 3a. Candidatura desde plataforma sin soporte de preguntas → LTI envia cuestionario por email/SMS; candidatura en estado "Pendiente de criba" hasta respuesta
+- 5a. El reclutador hace override del descarte automatico para una excepcion justificada
+- 6a. El parsing del CV falla → El sistema lo marca para entrada manual de datos
+- 8a. La puntuacion de confianza de la IA es baja → Candidato marcado para revision manual
+- 10a. El reclutador no esta de acuerdo con la puntuacion IA → Bucle de feedback para mejorar el modelo
 
-**Postconditions**:
-- Candidates are scored, ranked, and available in the pipeline
-- Rejected candidates receive personalized feedback automatically
-
-```mermaid
-sequenceDiagram
-    actor R as Recruiter
-    participant LTI as LTI Platform
-    participant AI as AI Engine
-    participant JB as Job Boards
-    actor C as Candidate
-
-    R->>LTI: Create & publish job position
-    LTI->>JB: Distribute job posting
-    JB-->>C: Job posting visible
-    C->>LTI: Submit application (resume + cover letter)
-    LTI->>AI: Parse resume & extract data
-    AI-->>LTI: Structured candidate data
-    LTI->>AI: Score candidate vs. requirements
-    AI-->>LTI: AI score + summary + risk flags
-    LTI-->>R: Present ranked candidate list
-    R->>LTI: Review & advance/reject candidates
-    LTI-->>C: Status notification (advanced/rejected)
-    
-    Note over R,AI: Feedback loop: Recruiter decisions<br/>improve AI model over time
-```
-
----
-
-### 4.2 Use Case 2: Collaborative Candidate Evaluation
-
-**Actors**: Recruiter, Hiring Manager
-
-**Description**: After candidates pass initial screening, the recruiter and hiring manager collaborate in real time to evaluate shortlisted candidates using structured scorecards, shared notes, and a consensus dashboard.
-
-**Preconditions**:
-- Candidates have been screened and moved to evaluation stage
-- Hiring manager has been assigned to the position
-- Evaluation scorecard template is configured
-
-**Main Flow**:
-1. Recruiter moves shortlisted candidates to "Evaluation" stage
-2. System notifies the hiring manager with a link to the shared evaluation workspace
-3. Hiring manager opens the candidate profile and evaluation scorecard
-4. Both recruiter and hiring manager independently score the candidate on predefined criteria
-5. They add comments and notes in real time (visible to each other live)
-6. System aggregates scores and highlights agreement/disagreement areas
-7. Recruiter and hiring manager discuss disagreements via threaded comments
-8. Consensus is reached; candidate is either advanced to interview or rejected
-
-**Alternative Flows**:
-- 4a. Additional evaluators are invited → System sends access links
-- 6a. Strong disagreement detected → System suggests a calibration discussion
-- 8a. No consensus → Escalated to a decision-maker (e.g., VP)
-
-**Postconditions**:
-- Candidate has aggregated evaluation scores from all evaluators
-- Decision (advance/reject) is recorded with full audit trail
-- Candidate is notified of their status
+**Postcondiciones**:
+- Los candidatos que no cumplen deal-breakers estan descartados con feedback inmediato
+- Los candidatos restantes estan puntuados, clasificados y disponibles en el pipeline
+- Los candidatos rechazados por IA reciben feedback personalizado automaticamente
 
 ```mermaid
 sequenceDiagram
-    actor R as Recruiter
-    participant LTI as LTI Platform
-    participant RT as Real-Time Engine
-    actor HM as Hiring Manager
+    actor R as Reclutador
+    participant LTI as Plataforma LTI
+    participant AI as Motor de IA
+    participant JB as Portales de Empleo
+    actor C as Candidato
 
-    R->>LTI: Move candidates to Evaluation stage
-    LTI-->>HM: Notification: candidates ready for review
+    R->>LTI: Crear puesto + configurar preguntas deal-breaker
+    R->>LTI: Publicar puesto
+    LTI->>JB: Distribuir oferta (+ sincronizar preguntas)
+    JB-->>C: Oferta visible
+    C->>LTI: Responder preguntas + enviar candidatura
     
-    par Parallel Evaluation
-        R->>LTI: Open shared evaluation workspace
-        HM->>LTI: Open shared evaluation workspace
+    LTI->>LTI: Evaluar respuestas deal-breaker
+
+    alt No cumple criterios minimos
+        LTI-->>C: Descarte automatico + feedback transparente
+    else Cumple criterios (o pendiente de criba)
+        LTI->>AI: Parsear CV y extraer datos
+        AI-->>LTI: Datos estructurados del candidato
+        LTI->>AI: Puntuar candidato vs. requisitos
+        AI-->>LTI: Puntuacion IA + resumen + alertas
+        LTI-->>R: Presentar lista de candidatos clasificada
+        R->>LTI: Revisar y avanzar/rechazar candidatos
+        LTI-->>C: Notificacion de estado (avanzado/rechazado)
     end
     
-    R->>RT: Score candidate on criteria
-    RT-->>HM: Live score update visible
-    HM->>RT: Score candidate on criteria
-    RT-->>R: Live score update visible
-    
-    R->>RT: Add comment on candidate
-    RT-->>HM: Comment appears in real time
-    HM->>RT: Reply to comment
-    RT-->>R: Reply visible immediately
-    
-    LTI->>LTI: Aggregate scores & detect consensus
-    LTI-->>R: Consensus dashboard (agree/disagree areas)
-    LTI-->>HM: Consensus dashboard (agree/disagree areas)
-    
-    R->>LTI: Final decision: advance to interview
-    LTI-->>HM: Decision confirmation
+    Note over R,AI: Bucle de feedback: las decisiones del<br/>reclutador mejoran el modelo IA
 ```
 
 ---
 
-### 4.3 Use Case 3: Automated Interview Scheduling
+### 4.2 Caso de Uso 2: Evaluacion Colaborativa de Candidatos
 
-**Actor**: Recruiter, Candidate, Interviewer(s)
+**Actores**: Reclutador, Responsable de Contratacion (Hiring Manager)
 
-**Description**: Once a candidate is approved for interview, the system automatically coordinates availability across all parties, proposes optimal time slots, sends invitations with video links, and handles rescheduling.
+**Descripcion**: Despues de que los candidatos pasan el cribado inicial, el reclutador y el responsable de contratacion colaboran en tiempo real para evaluar a los candidatos preseleccionados usando scorecards estructurados, notas compartidas y un dashboard de consenso.
 
-**Preconditions**:
-- Candidate has been advanced to the Interview stage
-- Interviewer(s) have connected their calendars to LTI
-- Interview type and duration have been configured
+**Precondiciones**:
+- Los candidatos han sido cribados y movidos a la etapa de evaluacion
+- El responsable de contratacion ha sido asignado al puesto
+- La plantilla de scorecard de evaluacion esta configurada
 
-**Main Flow**:
-1. Recruiter triggers interview scheduling for a candidate
-2. System reads interviewer(s) calendar availability
-3. AI selects top 3 optimal time slots considering: interviewer availability, candidate timezone, interview load balancing
-4. System sends candidate an email/SMS with selectable time slots
-5. Candidate selects preferred slot via the candidate portal
-6. System creates calendar events for all parties with video conferencing link
-7. System sends confirmation emails with interview details and preparation materials
-8. 24h before: System sends automated reminders to all parties
+**Flujo Principal**:
+1. El reclutador mueve a los candidatos preseleccionados a la etapa de "Evaluacion"
+2. El sistema notifica al responsable de contratacion con un enlace al espacio de evaluacion compartido
+3. El responsable de contratacion abre el perfil del candidato y el scorecard de evaluacion
+4. Tanto el reclutador como el responsable puntuan al candidato de forma independiente en criterios predefinidos
+5. Anaden comentarios y notas en tiempo real (visibles mutuamente en vivo)
+6. El sistema agrega las puntuaciones y destaca areas de acuerdo/desacuerdo
+7. El reclutador y el responsable discuten discrepancias mediante comentarios con hilos
+8. Se alcanza el consenso; el candidato avanza a entrevista o es rechazado
 
-**Alternative Flows**:
-- 3a. No available slots found → System suggests expanding date range or alternative interviewers
-- 5a. Candidate doesn't respond within 48h → Automated follow-up reminder
-- 5b. Candidate requests different times → System proposes new slots
-- 7a. Interviewer cancels → System automatically reschedules with candidate
+**Flujos Alternativos**:
+- 4a. Se invita a evaluadores adicionales → El sistema envia enlaces de acceso
+- 6a. Se detecta un desacuerdo fuerte → El sistema sugiere una sesion de calibracion
+- 8a. No hay consenso → Se escala a un decisor (ej. VP)
 
-**Postconditions**:
-- Interview is scheduled in all participants' calendars
-- Video conferencing room is created
-- All parties have received confirmation and reminders
-- Interview appears in the hiring pipeline with status tracking
+**Postcondiciones**:
+- El candidato tiene puntuaciones de evaluacion agregadas de todos los evaluadores
+- La decision (avanzar/rechazar) queda registrada con trazabilidad completa
+- El candidato es notificado de su estado
 
 ```mermaid
 sequenceDiagram
-    actor R as Recruiter
-    participant LTI as LTI Platform
-    participant AI as AI Scheduler
-    participant CAL as Calendar Service
-    actor INT as Interviewer
-    actor C as Candidate
+    actor R as Reclutador
+    participant LTI as Plataforma LTI
+    participant RT as Motor Tiempo Real
+    actor HM as Responsable de Contratacion
 
-    R->>LTI: Trigger interview scheduling
-    LTI->>CAL: Fetch interviewer availability
-    CAL-->>LTI: Available time slots
-    LTI->>AI: Optimize slot selection
-    AI-->>LTI: Top 3 recommended slots
-    LTI-->>C: Email/SMS with time slot options
-    C->>LTI: Select preferred slot
-    LTI->>CAL: Create calendar events (all parties)
-    CAL-->>INT: Calendar invite + video link
-    CAL-->>C: Calendar invite + video link
-    LTI-->>R: Confirmation: interview scheduled
-    LTI-->>C: Preparation materials email
+    R->>LTI: Mover candidatos a etapa de Evaluacion
+    LTI-->>HM: Notificacion: candidatos listos para revision
     
-    Note over LTI: 24h before interview
-    LTI-->>INT: Automated reminder
-    LTI-->>C: Automated reminder
+    par Evaluacion en Paralelo
+        R->>LTI: Abrir espacio de evaluacion compartido
+        HM->>LTI: Abrir espacio de evaluacion compartido
+    end
     
-    alt Interviewer cancels
-        INT->>LTI: Cancel interview
-        LTI->>AI: Find alternative slots
-        AI-->>LTI: New recommended slots
-        LTI-->>C: Rescheduling options
+    R->>RT: Puntuar candidato en criterios
+    RT-->>HM: Puntuacion visible en vivo
+    HM->>RT: Puntuar candidato en criterios
+    RT-->>R: Puntuacion visible en vivo
+    
+    R->>RT: Anadir comentario sobre candidato
+    RT-->>HM: Comentario aparece en tiempo real
+    HM->>RT: Responder al comentario
+    RT-->>R: Respuesta visible inmediatamente
+    
+    LTI->>LTI: Agregar puntuaciones y detectar consenso
+    LTI-->>R: Dashboard de consenso (areas de acuerdo/desacuerdo)
+    LTI-->>HM: Dashboard de consenso (areas de acuerdo/desacuerdo)
+    
+    R->>LTI: Decision final: avanzar a entrevista
+    LTI-->>HM: Confirmacion de la decision
+```
+
+---
+
+### 4.3 Caso de Uso 3: Programacion Automatizada de Entrevistas
+
+**Actores**: Reclutador, Candidato, Entrevistador(es)
+
+**Descripcion**: Una vez que un candidato es aprobado para entrevista, el sistema coordina automaticamente la disponibilidad de todas las partes, propone franjas horarias optimas, envia invitaciones con enlaces de video y gestiona las reprogramaciones.
+
+**Precondiciones**:
+- El candidato ha sido avanzado a la etapa de Entrevista
+- Los entrevistadores han conectado sus calendarios a LTI
+- El tipo y duracion de la entrevista han sido configurados
+
+**Flujo Principal**:
+1. El reclutador activa la programacion de entrevista para un candidato
+2. El sistema consulta la disponibilidad de los calendarios de los entrevistadores
+3. La IA selecciona las 3 mejores franjas horarias considerando: disponibilidad del entrevistador, zona horaria del candidato, equilibrio de carga de entrevistas
+4. El sistema envia al candidato un email/SMS con las franjas seleccionables
+5. El candidato selecciona su franja preferida a traves del portal de candidatos
+6. El sistema crea eventos de calendario para todas las partes con enlace de videoconferencia
+7. El sistema envia emails de confirmacion con detalles de la entrevista y materiales de preparacion
+8. 24h antes: El sistema envia recordatorios automaticos a todas las partes
+
+**Flujos Alternativos**:
+- 3a. No se encuentran franjas disponibles → El sistema sugiere ampliar el rango de fechas o entrevistadores alternativos
+- 5a. El candidato no responde en 48h → Recordatorio de seguimiento automatico
+- 5b. El candidato solicita horarios diferentes → El sistema propone nuevas franjas
+- 7a. El entrevistador cancela → El sistema reprograma automaticamente con el candidato
+
+**Postcondiciones**:
+- La entrevista esta programada en los calendarios de todos los participantes
+- La sala de videoconferencia esta creada
+- Todas las partes han recibido confirmacion y recordatorios
+- La entrevista aparece en el pipeline de contratacion con seguimiento de estado
+
+```mermaid
+sequenceDiagram
+    actor R as Reclutador
+    participant LTI as Plataforma LTI
+    participant AI as Programador IA
+    participant CAL as Servicio de Calendario
+    actor INT as Entrevistador
+    actor C as Candidato
+
+    R->>LTI: Activar programacion de entrevista
+    LTI->>CAL: Obtener disponibilidad del entrevistador
+    CAL-->>LTI: Franjas horarias disponibles
+    LTI->>AI: Optimizar seleccion de franjas
+    AI-->>LTI: Top 3 franjas recomendadas
+    LTI-->>C: Email/SMS con opciones de horario
+    C->>LTI: Seleccionar franja preferida
+    LTI->>CAL: Crear eventos de calendario (todas las partes)
+    CAL-->>INT: Invitacion de calendario + enlace de video
+    CAL-->>C: Invitacion de calendario + enlace de video
+    LTI-->>R: Confirmacion: entrevista programada
+    LTI-->>C: Email con materiales de preparacion
+    
+    Note over LTI: 24h antes de la entrevista
+    LTI-->>INT: Recordatorio automatico
+    LTI-->>C: Recordatorio automatico
+    
+    alt El entrevistador cancela
+        INT->>LTI: Cancelar entrevista
+        LTI->>AI: Buscar franjas alternativas
+        AI-->>LTI: Nuevas franjas recomendadas
+        LTI-->>C: Opciones de reprogramacion
     end
 ```
 
 ---
 
-## 5. Data Model
+## 5. Modelo de Datos
 
-### 5.1 Entity-Relationship Diagram
+### 5.1 Diagrama Entidad-Relacion
 
 ```mermaid
 erDiagram
@@ -512,6 +543,27 @@ erDiagram
         timestamp created_at
     }
 
+    SCREENING_QUESTION {
+        uuid id PK
+        uuid job_position_id FK
+        varchar question_text
+        enum answer_type
+        varchar expected_answer
+        boolean is_eliminatory
+        integer display_order
+        timestamp created_at
+    }
+
+    SCREENING_RESPONSE {
+        uuid id PK
+        uuid application_id FK
+        uuid screening_question_id FK
+        varchar answer_value
+        boolean passed
+        enum source_channel
+        timestamp answered_at
+    }
+
     JOB_PUBLICATION {
         uuid id PK
         uuid job_position_id FK
@@ -539,108 +591,113 @@ erDiagram
     USER ||--o{ EVALUATION : "writes"
     EVALUATION ||--o{ EVALUATION_CRITERIA : "contains"
     PIPELINE_STAGE ||--o{ EVALUATION : "belongs to"
+    JOB_POSITION ||--o{ SCREENING_QUESTION : "defines"
+    APPLICATION ||--o{ SCREENING_RESPONSE : "has"
+    SCREENING_QUESTION ||--o{ SCREENING_RESPONSE : "answered by"
     USER ||--o{ NOTIFICATION : "receives"
     USER ||--o{ ACTIVITY_LOG : "generates"
 ```
 
-### 5.2 Entity Descriptions
+### 5.2 Descripcion de Entidades
 
-| Entity | Description | Key Relationships |
+| Entidad | Descripcion | Relaciones Clave |
 |---|---|---|
-| **Company** | Organization using LTI. Holds subscription and billing info. | Parent of Users and Departments |
-| **Department** | Business unit within a company (e.g., Engineering, Marketing). | Owns Job Positions |
-| **User** | System user: recruiter, hiring manager, or admin. | Creates positions, evaluates candidates, conducts interviews |
-| **Job Position** | Open role with description, requirements, and salary range. | Has a multi-stage pipeline, receives applications |
-| **Candidate** | Person applying for jobs. Stores parsed resume data. | Submits applications across multiple positions |
-| **Application** | Link between a candidate and a job position. Tracks AI score and current stage. | Central entity connecting candidate journey |
-| **Pipeline Stage** | Step in the hiring pipeline (e.g., Screening, Interview, Offer). Configurable per position. | Contains automation rules |
-| **Interview** | Scheduled meeting between an interviewer and a candidate. | Linked to an application and a user (interviewer) |
-| **Evaluation** | Structured assessment of a candidate by an evaluator at a pipeline stage. | Contains multiple scored criteria |
-| **Evaluation Criteria** | Individual scored dimension within an evaluation (e.g., technical skills, communication). | Part of an evaluation |
-| **Notification** | In-app notification for users about pipeline events. | Sent to users |
-| **Activity Log** | Audit trail of all actions in the system. | Tracks who did what and when |
-| **Job Publication** | Record of a job posting on a specific channel with performance metrics. | Links job to external distribution |
+| **Company** | Organizacion que usa LTI. Contiene informacion de suscripcion y facturacion. | Padre de User y Department |
+| **Department** | Unidad de negocio dentro de una empresa (ej. Ingenieria, Marketing). | Contiene JobPosition |
+| **User** | Usuario del sistema: reclutador, responsable de contratacion o administrador. | Crea posiciones, evalua candidatos, realiza entrevistas |
+| **JobPosition** | Rol abierto con descripcion, requisitos y rango salarial. | Tiene un pipeline multi-etapa, recibe Application |
+| **Candidate** | Persona que aplica a puestos. Almacena datos del CV parseado. | Envia Application a multiples posiciones |
+| **Application** | Vinculo entre un Candidate y un JobPosition. Registra la puntuacion IA y la etapa actual. | Entidad central que conecta el recorrido del candidato |
+| **PipelineStage** | Paso en el pipeline de contratacion (ej. Cribado, Entrevista, Oferta). Configurable por puesto. | Contiene reglas de automatizacion |
+| **Interview** | Reunion programada entre un entrevistador y un candidato. | Vinculada a una Application y un User (entrevistador) |
+| **Evaluation** | Valoracion estructurada de un candidato por un evaluador en una etapa del pipeline. | Contiene multiples EvaluationCriteria puntuados |
+| **EvaluationCriteria** | Dimension individual puntuada dentro de una Evaluation (ej. habilidades tecnicas, comunicacion). | Parte de una Evaluation |
+| **Notification** | Notificacion in-app para usuarios sobre eventos del pipeline. | Enviada a User |
+| **ActivityLog** | Trazabilidad de todas las acciones en el sistema. | Registra quien hizo que y cuando |
+| **ScreeningQuestion** | Pregunta eliminatoria deal-breaker configurada por puesto (ej. expectativa salarial, modalidad de trabajo). | Definida por JobPosition, respondida via ScreeningResponse |
+| **ScreeningResponse** | Respuesta de un candidato a una pregunta eliminatoria, con resultado de aprobado/no aprobado y canal de origen. | Vincula Application con ScreeningQuestion |
+| **JobPublication** | Registro de una oferta publicada en un canal especifico con metricas de rendimiento. | Vincula JobPosition con distribucion externa |
 
 ---
 
-## 6. High-Level System Design
+## 6. Diseno del Sistema a Alto Nivel
 
-### 6.1 Architecture Overview
+### 6.1 Vision General de la Arquitectura
 
-LTI follows a **microservices architecture** deployed on cloud infrastructure (AWS/GCP). The system is divided into domain-specific services that communicate via an event bus for asynchronous operations and REST/gRPC for synchronous calls.
+LTI sigue una **arquitectura de microservicios** desplegada en infraestructura cloud (AWS/GCP). El sistema esta dividido en servicios especificos por dominio que se comunican mediante un bus de eventos para operaciones asincronas y REST/gRPC para llamadas sincronas.
 
-**Key architectural decisions**:
+**Decisiones arquitectonicas clave**:
 
-- **API Gateway**: Single entry point for all client requests, handling authentication, rate limiting, and routing
-- **Event-Driven Architecture**: Services publish domain events (e.g., "ApplicationReceived", "CandidateScored") enabling loose coupling and eventual consistency
-- **CQRS for Analytics**: Separate read models optimized for dashboards and reporting
-- **WebSocket Layer**: Powers real-time collaboration features (live evaluation, notifications)
-- **AI/ML Pipeline**: Isolated compute environment for model inference and training, accessed via async job queue
+- **API Gateway**: Punto de entrada unico para todas las peticiones de los clientes, gestionando autenticacion, rate limiting y enrutamiento
+- **Arquitectura Dirigida por Eventos**: Los servicios publican eventos de dominio (ej. "ApplicationReceived", "CandidateScored") permitiendo bajo acoplamiento y consistencia eventual
+- **CQRS para Analitica**: Modelos de lectura separados optimizados para dashboards e informes
+- **Capa WebSocket**: Alimenta las funcionalidades de colaboracion en tiempo real (evaluacion en vivo, notificaciones)
+- **Pipeline IA/ML**: Entorno de computacion aislado para inferencia y entrenamiento de modelos, accesible via cola de trabajos asincrona
 
-### 6.2 Service Breakdown
+### 6.2 Desglose de Servicios
 
-| Service | Responsibility | Database |
+| Servicio | Responsabilidad | Base de Datos |
 |---|---|---|
-| **Auth Service** | Authentication, authorization, SSO, user management | PostgreSQL |
-| **Job Service** | Job position CRUD, pipeline configuration, publishing | PostgreSQL |
-| **Candidate Service** | Candidate profiles, resume parsing, deduplication | PostgreSQL + Elasticsearch |
-| **Application Service** | Applications, pipeline state management, stage transitions | PostgreSQL |
-| **AI Service** | Resume scoring, candidate ranking, job description optimization, predictions | PostgreSQL + Vector DB |
-| **Collaboration Service** | Real-time evaluation, comments, notifications, presence | Redis + PostgreSQL |
-| **Interview Service** | Scheduling, calendar integration, reminders | PostgreSQL |
-| **Analytics Service** | Metrics aggregation, dashboards, reports, predictive analytics | ClickHouse |
-| **Integration Service** | Job board connectors, HRIS sync, webhook management | PostgreSQL |
-| **Notification Service** | Email, SMS, push, in-app notifications | PostgreSQL + Redis |
+| **Servicio de Autenticacion** | Autenticacion, autorizacion, SSO, gestion de usuarios | PostgreSQL |
+| **Servicio de Puestos** | CRUD de puestos, configuracion de pipeline, publicacion | PostgreSQL |
+| **Servicio de Candidatos** | Perfiles de candidatos, parsing de CVs, deduplicacion | PostgreSQL + Elasticsearch |
+| **Servicio de Candidaturas** | Candidaturas, gestion de estado del pipeline, transiciones de etapa | PostgreSQL |
+| **Servicio de IA** | Puntuacion de CVs, clasificacion de candidatos, optimizacion de descripciones, predicciones | PostgreSQL + Vector DB |
+| **Servicio de Colaboracion** | Evaluacion en tiempo real, comentarios, notificaciones, presencia | Redis + PostgreSQL |
+| **Servicio de Entrevistas** | Programacion, integracion con calendarios, recordatorios | PostgreSQL |
+| **Servicio de Analitica** | Agregacion de metricas, dashboards, informes, analitica predictiva | ClickHouse |
+| **Servicio de Integraciones** | Conectores con portales de empleo, sincronizacion HRIS, gestion de webhooks | PostgreSQL |
+| **Servicio de Notificaciones** | Email, SMS, push, notificaciones in-app | PostgreSQL + Redis |
 
-### 6.3 System Architecture Diagram
+### 6.3 Diagrama de Arquitectura del Sistema
 
 ```mermaid
 graph TB
-    subgraph Clients["Clients"]
-        WEB["Web App<br/>(React SPA)"]
-        MOB["Mobile App<br/>(React Native)"]
-        CP["Candidate Portal<br/>(Next.js)"]
-        API_EXT["External API<br/>Consumers"]
+    subgraph Clientes["Clientes"]
+        WEB["App Web<br/>(React SPA)"]
+        MOB["App Movil<br/>(React Native)"]
+        CP["Portal del Candidato<br/>(Next.js)"]
+        API_EXT["Consumidores<br/>API Externos"]
     end
 
-    subgraph Gateway["API Layer"]
+    subgraph Gateway["Capa API"]
         AG["API Gateway<br/>(Kong/AWS API GW)"]
-        WS["WebSocket Server<br/>(Socket.io)"]
+        WS["Servidor WebSocket<br/>(Socket.io)"]
     end
 
-    subgraph Services["Microservices"]
-        AUTH["Auth Service"]
-        JOB["Job Service"]
-        CAND["Candidate Service"]
-        APP["Application Service"]
-        AI["AI & Automation<br/>Service"]
-        COLLAB["Collaboration<br/>Service"]
-        INT_SVC["Interview Service"]
-        ANALYTICS["Analytics Service"]
-        INTEG["Integration Service"]
-        NOTIF["Notification Service"]
+    subgraph Servicios["Microservicios"]
+        AUTH["Servicio de Autenticacion"]
+        JOB["Servicio de Puestos"]
+        CAND["Servicio de Candidatos"]
+        APP["Servicio de Candidaturas"]
+        AI["Servicio de IA y<br/>Automatizacion"]
+        COLLAB["Servicio de<br/>Colaboracion"]
+        INT_SVC["Servicio de Entrevistas"]
+        ANALYTICS["Servicio de Analitica"]
+        INTEG["Servicio de Integraciones"]
+        NOTIF["Servicio de Notificaciones"]
     end
 
-    subgraph DataLayer["Data Layer"]
-        PG["PostgreSQL<br/>(Primary DB)"]
-        ES["Elasticsearch<br/>(Search)"]
-        REDIS["Redis<br/>(Cache & Pub/Sub)"]
-        CH["ClickHouse<br/>(Analytics)"]
-        S3["Object Storage<br/>(S3 - Resumes/Files)"]
+    subgraph CapaDatos["Capa de Datos"]
+        PG["PostgreSQL<br/>(BD Principal)"]
+        ES["Elasticsearch<br/>(Busqueda)"]
+        REDIS["Redis<br/>(Cache y Pub/Sub)"]
+        CH["ClickHouse<br/>(Analitica)"]
+        S3["Almacenamiento de Objetos<br/>(S3 - CVs/Archivos)"]
         VDB["Vector DB<br/>(Pinecone)"]
     end
 
-    subgraph EventBus["Event Bus"]
+    subgraph BusEventos["Bus de Eventos"]
         KAFKA["Apache Kafka /<br/>AWS EventBridge"]
     end
 
-    subgraph External["External Services"]
-        JB["Job Boards<br/>(LinkedIn, Indeed)"]
-        CAL["Calendar APIs<br/>(Google, Outlook)"]
-        EMAIL["Email Service<br/>(SendGrid)"]
-        SMS["SMS Service<br/>(Twilio)"]
-        VIDEO["Video Conferencing<br/>(Zoom, Meet)"]
-        LLM["LLM Provider<br/>(Claude API)"]
+    subgraph Externos["Servicios Externos"]
+        JB["Portales de Empleo<br/>(LinkedIn, Indeed)"]
+        CAL["APIs de Calendario<br/>(Google, Outlook)"]
+        EMAIL["Servicio de Email<br/>(SendGrid)"]
+        SMS["Servicio de SMS<br/>(Twilio)"]
+        VIDEO["Videoconferencia<br/>(Zoom, Meet)"]
+        LLM["Proveedor LLM<br/>(Claude API)"]
     end
 
     WEB --> AG
@@ -696,90 +753,90 @@ graph TB
     CAND --> S3
     JOB --> S3
 
-    style Clients fill:#e1f5fe
+    style Clientes fill:#e1f5fe
     style Gateway fill:#fff3e0
-    style Services fill:#e8f5e9
-    style DataLayer fill:#f3e5f5
-    style EventBus fill:#fff9c4
-    style External fill:#fce4ec
+    style Servicios fill:#e8f5e9
+    style CapaDatos fill:#f3e5f5
+    style BusEventos fill:#fff9c4
+    style Externos fill:#fce4ec
 ```
 
-### 6.4 Key Architecture Patterns
+### 6.4 Patrones Arquitectonicos Clave
 
-- **Authentication**: JWT-based with refresh tokens. SSO via SAML/OIDC for enterprise customers.
-- **Real-Time**: WebSocket connections managed by the Collaboration Service. Uses Redis Pub/Sub for cross-instance message delivery.
-- **File Handling**: Resumes and documents uploaded directly to S3 via pre-signed URLs. The Candidate Service triggers async parsing.
-- **AI Pipeline**: Applications enqueue scoring jobs. The AI Service processes them asynchronously, publishes results as events that the Application Service consumes.
-- **Search**: Elasticsearch powers candidate search with fuzzy matching, skill-based filtering, and full-text search across resumes.
-- **Event Sourcing**: Pipeline stage transitions are event-sourced for complete audit trail and analytics replay.
+- **Autenticacion**: Basada en JWT con refresh tokens. SSO via SAML/OIDC para clientes enterprise.
+- **Tiempo Real**: Conexiones WebSocket gestionadas por el Servicio de Colaboracion. Usa Redis Pub/Sub para entrega de mensajes entre instancias.
+- **Gestion de Archivos**: CVs y documentos subidos directamente a S3 mediante URLs pre-firmadas. El Servicio de Candidatos activa el parsing asincrono.
+- **Pipeline de IA**: Las candidaturas encolan trabajos de puntuacion. El Servicio de IA los procesa asincronamente y publica resultados como eventos que consume el Servicio de Candidaturas.
+- **Busqueda**: Elasticsearch potencia la busqueda de candidatos con coincidencia difusa, filtrado por habilidades y busqueda de texto completo en CVs.
+- **Event Sourcing**: Las transiciones de etapas del pipeline usan event sourcing para trazabilidad completa y replay de analitica.
 
 ---
 
-## 7. C4 Diagram — AI & Automation Service
+## 7. Diagrama C4 — Servicio de IA y Automatizacion
 
-The AI & Automation Service is LTI's most differentiating component. This section drills down from the system context to the component level using the C4 model.
+El Servicio de IA y Automatizacion es el componente mas diferenciador de LTI. Esta seccion profundiza desde el contexto del sistema hasta el nivel de componentes usando el modelo C4.
 
-### 7.1 Level 1 — System Context
+### 7.1 Nivel 1 — Contexto del Sistema
 
-Shows how the AI Service fits within the broader LTI ecosystem and interacts with external systems.
+Muestra como el Servicio de IA encaja dentro del ecosistema de LTI e interactua con sistemas externos.
 
 ```mermaid
 C4Context
-    title LTI System Context - AI & Automation Service Focus
+    title Contexto del Sistema LTI - Foco en Servicio de IA y Automatizacion
 
-    Person(recruiter, "Recruiter", "Creates jobs, reviews AI-screened candidates")
-    Person(hm, "Hiring Manager", "Evaluates candidates, provides feedback to AI")
-    Person(candidate, "Candidate", "Submits applications, interacts with chatbot")
+    Person(reclutador, "Reclutador", "Crea puestos, revisa candidatos cribados por IA")
+    Person(hm, "Responsable de Contratacion", "Evalua candidatos, da feedback a la IA")
+    Person(candidato, "Candidato", "Envia candidaturas, interactua con el chatbot")
 
-    System(lti, "LTI Platform", "AI-native ATS for the full hiring lifecycle")
+    System(lti, "Plataforma LTI", "ATS con IA nativa para el ciclo completo de contratacion")
 
-    System_Ext(jobboards, "Job Boards", "LinkedIn, Indeed, Glassdoor")
-    System_Ext(calendar, "Calendar Systems", "Google Calendar, Outlook")
-    System_Ext(llm, "LLM Provider", "Claude API for NLP tasks")
+    System_Ext(portales, "Portales de Empleo", "LinkedIn, Indeed, Glassdoor")
+    System_Ext(calendario, "Sistemas de Calendario", "Google Calendar, Outlook")
+    System_Ext(llm, "Proveedor LLM", "Claude API para tareas NLP")
     System_Ext(email, "Email/SMS", "SendGrid, Twilio")
 
-    Rel(recruiter, lti, "Manages positions, reviews candidates")
-    Rel(hm, lti, "Evaluates and decides on candidates")
-    Rel(candidate, lti, "Applies and tracks status")
-    Rel(lti, jobboards, "Publishes jobs, receives applications")
-    Rel(lti, calendar, "Syncs availability, creates events")
-    Rel(lti, llm, "Sends prompts, receives analysis")
-    Rel(lti, email, "Sends notifications")
+    Rel(reclutador, lti, "Gestiona puestos, revisa candidatos")
+    Rel(hm, lti, "Evalua y decide sobre candidatos")
+    Rel(candidato, lti, "Aplica y consulta estado")
+    Rel(lti, portales, "Publica ofertas, recibe candidaturas")
+    Rel(lti, calendario, "Sincroniza disponibilidad, crea eventos")
+    Rel(lti, llm, "Envia prompts, recibe analisis")
+    Rel(lti, email, "Envia notificaciones")
 ```
 
-### 7.2 Level 2 — Container Diagram
+### 7.2 Nivel 2 — Diagrama de Contenedores
 
-Shows the major containers (deployable units) within LTI, highlighting the AI Service's position.
+Muestra los contenedores principales (unidades desplegables) dentro de LTI, destacando la posicion del Servicio de IA.
 
 ```mermaid
 C4Container
-    title LTI Container Diagram
+    title Diagrama de Contenedores de LTI
 
-    Person(recruiter, "Recruiter")
-    Person(hm, "Hiring Manager")
+    Person(reclutador, "Reclutador")
+    Person(hm, "Responsable de Contratacion")
 
-    System_Boundary(lti, "LTI Platform") {
-        Container(webapp, "Web Application", "React, TypeScript", "SPA for recruiters and hiring managers")
-        Container(api_gw, "API Gateway", "Kong", "Routes, authenticates, rate limits")
-        Container(job_svc, "Job Service", "Node.js", "Job CRUD and pipeline config")
-        Container(cand_svc, "Candidate Service", "Node.js", "Candidate profiles and search")
-        Container(app_svc, "Application Service", "Node.js", "Application lifecycle management")
-        Container(ai_svc, "AI & Automation Service", "Python, FastAPI", "AI scoring, NLP, automation engine")
-        Container(collab_svc, "Collaboration Service", "Node.js, Socket.io", "Real-time evaluation and comments")
-        Container(notif_svc, "Notification Service", "Node.js", "Multi-channel notifications")
+    System_Boundary(lti, "Plataforma LTI") {
+        Container(webapp, "Aplicacion Web", "React, TypeScript", "SPA para reclutadores y responsables de contratacion")
+        Container(api_gw, "API Gateway", "Kong", "Enruta, autentica, limita peticiones")
+        Container(job_svc, "Servicio de Puestos", "Node.js", "CRUD de puestos y configuracion de pipeline")
+        Container(cand_svc, "Servicio de Candidatos", "Node.js", "Perfiles de candidatos y busqueda")
+        Container(app_svc, "Servicio de Candidaturas", "Node.js", "Gestion del ciclo de vida de candidaturas")
+        Container(ai_svc, "Servicio de IA y Automatizacion", "Python, FastAPI", "Puntuacion IA, NLP, motor de automatizacion")
+        Container(collab_svc, "Servicio de Colaboracion", "Node.js, Socket.io", "Evaluacion en tiempo real y comentarios")
+        Container(notif_svc, "Servicio de Notificaciones", "Node.js", "Notificaciones multicanal")
         
-        ContainerDb(pg, "PostgreSQL", "PostgreSQL 16", "Primary relational data store")
-        ContainerDb(redis, "Redis", "Redis 7", "Cache, pub/sub, sessions")
-        ContainerDb(vectordb, "Vector DB", "Pinecone", "Resume embeddings for similarity search")
-        ContainerDb(es, "Elasticsearch", "ES 8", "Full-text candidate search")
+        ContainerDb(pg, "PostgreSQL", "PostgreSQL 16", "Almacen de datos relacional principal")
+        ContainerDb(redis, "Redis", "Redis 7", "Cache, pub/sub, sesiones")
+        ContainerDb(vectordb, "Vector DB", "Pinecone", "Embeddings de CVs para busqueda por similitud")
+        ContainerDb(es, "Elasticsearch", "ES 8", "Busqueda de texto completo de candidatos")
         
-        Container(kafka, "Event Bus", "Kafka", "Async event streaming")
+        Container(kafka, "Bus de Eventos", "Kafka", "Streaming asincrono de eventos")
     }
 
-    System_Ext(llm, "Claude API", "LLM for NLP analysis")
+    System_Ext(llm, "Claude API", "LLM para analisis NLP")
 
-    Rel(recruiter, webapp, "Uses")
-    Rel(hm, webapp, "Uses")
+    Rel(reclutador, webapp, "Usa")
+    Rel(hm, webapp, "Usa")
     Rel(webapp, api_gw, "HTTPS/JSON")
     Rel(api_gw, job_svc, "REST")
     Rel(api_gw, cand_svc, "REST")
@@ -787,102 +844,102 @@ C4Container
     Rel(api_gw, ai_svc, "REST")
     Rel(webapp, collab_svc, "WebSocket")
     
-    Rel(app_svc, kafka, "Publishes ApplicationReceived")
-    Rel(kafka, ai_svc, "Consumes ApplicationReceived")
-    Rel(ai_svc, kafka, "Publishes CandidateScored")
-    Rel(kafka, app_svc, "Consumes CandidateScored")
-    Rel(kafka, notif_svc, "Consumes all events")
+    Rel(app_svc, kafka, "Publica ApplicationReceived")
+    Rel(kafka, ai_svc, "Consume ApplicationReceived")
+    Rel(ai_svc, kafka, "Publica CandidateScored")
+    Rel(kafka, app_svc, "Consume CandidateScored")
+    Rel(kafka, notif_svc, "Consume todos los eventos")
     
-    Rel(ai_svc, pg, "Reads/writes")
-    Rel(ai_svc, vectordb, "Stores/queries embeddings")
-    Rel(ai_svc, llm, "API calls for NLP")
-    Rel(cand_svc, es, "Indexes/searches candidates")
-    Rel(collab_svc, redis, "Pub/sub for real-time")
+    Rel(ai_svc, pg, "Lee/escribe")
+    Rel(ai_svc, vectordb, "Almacena/consulta embeddings")
+    Rel(ai_svc, llm, "Llamadas API para NLP")
+    Rel(cand_svc, es, "Indexa/busca candidatos")
+    Rel(collab_svc, redis, "Pub/sub para tiempo real")
 ```
 
-### 7.3 Level 3 — Component Diagram (AI & Automation Service)
+### 7.3 Nivel 3 — Diagrama de Componentes (Servicio de IA y Automatizacion)
 
-Drills into the internal architecture of the AI & Automation Service, showing its constituent components.
+Profundiza en la arquitectura interna del Servicio de IA y Automatizacion, mostrando sus componentes constituyentes.
 
 ```mermaid
 C4Component
-    title AI & Automation Service - Component Diagram
+    title Servicio de IA y Automatizacion - Diagrama de Componentes
 
-    Container_Boundary(ai_svc, "AI & Automation Service (Python / FastAPI)") {
-        Component(api, "AI API Controller", "FastAPI Router", "REST endpoints for scoring, analysis, and automation management")
-        Component(event_consumer, "Event Consumer", "Kafka Consumer", "Listens for ApplicationReceived, FeedbackProvided events")
-        Component(resume_parser, "Resume Parser", "Python, pdfplumber", "Extracts structured data from PDF/DOCX resumes")
-        Component(scoring_engine, "Scoring Engine", "Python, scikit-learn", "Calculates candidate-job fit score using ML model")
-        Component(nlp_analyzer, "NLP Analyzer", "LangChain, Claude API", "Generates candidate summaries, analyzes job descriptions, detects bias")
-        Component(embedding_service, "Embedding Service", "sentence-transformers", "Creates vector embeddings for semantic resume matching")
-        Component(automation_engine, "Automation Engine", "Python, rule engine", "Executes configurable pipeline automation rules")
-        Component(feedback_loop, "Feedback Loop Processor", "Python", "Incorporates recruiter decisions to retrain scoring model")
-        Component(jd_optimizer, "JD Optimizer", "LangChain, Claude API", "Optimizes job descriptions for inclusivity and SEO")
+    Container_Boundary(ai_svc, "Servicio de IA y Automatizacion (Python / FastAPI)") {
+        Component(api, "Controlador API de IA", "FastAPI Router", "Endpoints REST para puntuacion, analisis y gestion de automatizaciones")
+        Component(event_consumer, "Consumidor de Eventos", "Kafka Consumer", "Escucha eventos ApplicationReceived, FeedbackProvided")
+        Component(resume_parser, "Parser de CVs", "Python, pdfplumber", "Extrae datos estructurados de CVs en PDF/DOCX")
+        Component(scoring_engine, "Motor de Puntuacion", "Python, scikit-learn", "Calcula puntuacion de ajuste candidato-puesto usando modelo ML")
+        Component(nlp_analyzer, "Analizador NLP", "LangChain, Claude API", "Genera resumenes de candidatos, analiza descripciones, detecta sesgo")
+        Component(embedding_service, "Servicio de Embeddings", "sentence-transformers", "Crea embeddings vectoriales para busqueda semantica de CVs")
+        Component(automation_engine, "Motor de Automatizacion", "Python, motor de reglas", "Ejecuta reglas configurables de automatizacion del pipeline")
+        Component(feedback_loop, "Procesador de Feedback", "Python", "Incorpora decisiones del reclutador para reentrenar el modelo")
+        Component(jd_optimizer, "Optimizador de Descripciones", "LangChain, Claude API", "Optimiza descripciones de puestos para inclusividad y SEO")
     }
 
-    ContainerDb(pg, "PostgreSQL", "AI models config, scoring history, automation rules")
-    ContainerDb(vectordb, "Vector DB (Pinecone)", "Resume embeddings for similarity search")
-    ContainerDb(s3, "Object Storage (S3)", "Raw resume files")
-    Container(kafka, "Event Bus (Kafka)", "Async event streaming")
-    System_Ext(llm, "Claude API", "LLM provider for NLP tasks")
+    ContainerDb(pg, "PostgreSQL", "Config. modelos IA, historial de puntuaciones, reglas de automatizacion")
+    ContainerDb(vectordb, "Vector DB (Pinecone)", "Embeddings de CVs para busqueda por similitud")
+    ContainerDb(s3, "Almacenamiento de Objetos (S3)", "Archivos de CVs originales")
+    Container(kafka, "Bus de Eventos (Kafka)", "Streaming asincrono de eventos")
+    System_Ext(llm, "Claude API", "Proveedor LLM para tareas NLP")
 
-    Rel(event_consumer, kafka, "Consumes events")
-    Rel(event_consumer, resume_parser, "Triggers resume parsing")
-    Rel(event_consumer, scoring_engine, "Triggers scoring")
-    Rel(event_consumer, automation_engine, "Triggers automation rules")
+    Rel(event_consumer, kafka, "Consume eventos")
+    Rel(event_consumer, resume_parser, "Activa parsing de CV")
+    Rel(event_consumer, scoring_engine, "Activa puntuacion")
+    Rel(event_consumer, automation_engine, "Activa reglas de automatizacion")
 
-    Rel(api, scoring_engine, "On-demand scoring")
-    Rel(api, nlp_analyzer, "On-demand analysis")
-    Rel(api, jd_optimizer, "Optimize job description")
-    Rel(api, automation_engine, "CRUD automation rules")
+    Rel(api, scoring_engine, "Puntuacion bajo demanda")
+    Rel(api, nlp_analyzer, "Analisis bajo demanda")
+    Rel(api, jd_optimizer, "Optimizar descripcion de puesto")
+    Rel(api, automation_engine, "CRUD reglas de automatizacion")
 
-    Rel(resume_parser, s3, "Downloads resume file")
-    Rel(resume_parser, embedding_service, "Text to embedding")
-    Rel(embedding_service, vectordb, "Stores/queries embeddings")
+    Rel(resume_parser, s3, "Descarga archivo de CV")
+    Rel(resume_parser, embedding_service, "Texto a embedding")
+    Rel(embedding_service, vectordb, "Almacena/consulta embeddings")
     
-    Rel(scoring_engine, pg, "Reads model config, writes scores")
-    Rel(scoring_engine, vectordb, "Similarity queries")
+    Rel(scoring_engine, pg, "Lee config. modelo, escribe puntuaciones")
+    Rel(scoring_engine, vectordb, "Consultas de similitud")
     
-    Rel(nlp_analyzer, llm, "Prompts for analysis")
-    Rel(jd_optimizer, llm, "Prompts for optimization")
+    Rel(nlp_analyzer, llm, "Prompts para analisis")
+    Rel(jd_optimizer, llm, "Prompts para optimizacion")
     
-    Rel(automation_engine, pg, "Reads rules")
-    Rel(automation_engine, kafka, "Publishes actions (advance, reject, notify)")
+    Rel(automation_engine, pg, "Lee reglas")
+    Rel(automation_engine, kafka, "Publica acciones (advance, reject, notify)")
 
-    Rel(feedback_loop, pg, "Reads recruiter decisions")
-    Rel(feedback_loop, scoring_engine, "Updates model weights")
+    Rel(feedback_loop, pg, "Lee decisiones del reclutador")
+    Rel(feedback_loop, scoring_engine, "Actualiza pesos del modelo")
 ```
 
-### 7.4 AI Service Component Descriptions
+### 7.4 Descripcion de Componentes del Servicio de IA
 
-| Component | Technology | Responsibility |
+| Componente | Tecnologia | Responsabilidad |
 |---|---|---|
-| **AI API Controller** | FastAPI Router | Exposes REST endpoints for on-demand AI operations: scoring, analysis, JD optimization, and automation rule management |
-| **Event Consumer** | Kafka Consumer | Listens for domain events (new applications, feedback) and orchestrates the AI processing pipeline |
-| **Resume Parser** | pdfplumber, docx2txt | Extracts text and structured data (work history, education, skills) from uploaded resume files |
-| **Scoring Engine** | scikit-learn, XGBoost | Calculates a candidate-job fit score using a trained ML model that considers skills match, experience level, and semantic similarity |
-| **NLP Analyzer** | LangChain + Claude API | Generates human-readable candidate summaries, identifies strengths and red flags, and performs sentiment analysis on cover letters |
-| **Embedding Service** | sentence-transformers | Converts resume text into vector embeddings stored in Pinecone for fast semantic similarity matching against job requirements |
-| **Automation Engine** | Custom rule engine | Evaluates configurable if-then rules at each pipeline stage (e.g., "if AI score > 85, auto-advance to interview") |
-| **Feedback Loop Processor** | Python, scheduled job | Periodically collects recruiter accept/reject decisions and uses them to fine-tune the scoring model, closing the human-in-the-loop cycle |
-| **JD Optimizer** | LangChain + Claude API | Analyzes job descriptions for gendered language, jargon, and SEO; suggests improvements for inclusivity and reach |
+| **Controlador API de IA** | FastAPI Router | Expone endpoints REST para operaciones de IA bajo demanda: puntuacion, analisis, optimizacion de descripciones y gestion de reglas de automatizacion |
+| **Consumidor de Eventos** | Kafka Consumer | Escucha eventos de dominio (nuevas candidaturas, feedback) y orquesta el pipeline de procesamiento IA |
+| **Parser de CVs** | pdfplumber, docx2txt | Extrae texto y datos estructurados (experiencia laboral, formacion, habilidades) de los archivos de CV subidos |
+| **Motor de Puntuacion** | scikit-learn, XGBoost | Calcula una puntuacion de ajuste candidato-puesto usando un modelo ML que considera coincidencia de habilidades, nivel de experiencia y similitud semantica |
+| **Analizador NLP** | LangChain + Claude API | Genera resumenes legibles de candidatos, identifica fortalezas y senales de alerta, y realiza analisis de sentimiento de cartas de presentacion |
+| **Servicio de Embeddings** | sentence-transformers | Convierte el texto de los CVs en embeddings vectoriales almacenados en Pinecone para busqueda rapida de similitud semantica contra los requisitos del puesto |
+| **Motor de Automatizacion** | Motor de reglas personalizado | Evalua reglas if-then configurables en cada etapa del pipeline (ej. "si puntuacion IA > 85, auto-avanzar a entrevista") |
+| **Procesador de Feedback** | Python, tarea programada | Recopila periodicamente las decisiones de aceptacion/rechazo de los reclutadores y las usa para afinar el modelo de puntuacion, cerrando el ciclo humano-en-el-bucle |
+| **Optimizador de Descripciones** | LangChain + Claude API | Analiza descripciones de puestos buscando lenguaje sesgado, jerga y SEO; sugiere mejoras para inclusividad y alcance |
 
-### 7.5 AI Processing Flow
+### 7.5 Flujo de Procesamiento IA
 
 ```mermaid
 flowchart LR
-    A[New Application<br/>Event] --> B[Event Consumer]
-    B --> C[Resume Parser]
-    C --> D{Parse<br/>Success?}
-    D -- Yes --> E[Embedding<br/>Service]
-    D -- No --> F[Flag for<br/>Manual Review]
-    E --> G[Scoring<br/>Engine]
-    G --> H[NLP<br/>Analyzer]
-    H --> I[Automation<br/>Engine]
-    I --> J{Rules<br/>Match?}
-    J -- Auto-advance --> K[Publish:<br/>CandidateAdvanced]
-    J -- Auto-reject --> L[Publish:<br/>CandidateRejected]
-    J -- No match --> M[Publish:<br/>CandidateScored<br/>Awaiting Review]
+    A[Evento: Nueva<br/>Candidatura] --> B[Consumidor de Eventos]
+    B --> C[Parser de CVs]
+    C --> D{Parsing<br/>exitoso?}
+    D -- Si --> E[Servicio de<br/>Embeddings]
+    D -- No --> F[Marcar para<br/>revision manual]
+    E --> G[Motor de<br/>Puntuacion]
+    G --> H[Analizador<br/>NLP]
+    H --> I[Motor de<br/>Automatizacion]
+    I --> J{Reglas<br/>coinciden?}
+    J -- Auto-avanzar --> K[Publicar:<br/>CandidateAdvanced]
+    J -- Auto-rechazar --> L[Publicar:<br/>CandidateRejected]
+    J -- Sin coincidencia --> M[Publicar:<br/>CandidateScored<br/>Pendiente de revision]
 
     style A fill:#fff9c4
     style K fill:#c8e6c9
@@ -892,25 +949,25 @@ flowchart LR
 
 ---
 
-## Appendix: Technology Stack Summary
+## Apendice: Resumen del Stack Tecnologico
 
-| Layer | Technology | Rationale |
+| Capa | Tecnologia | Justificacion |
 |---|---|---|
-| **Frontend** | React, TypeScript, TailwindCSS | Modern, component-based UI with type safety |
-| **Mobile** | React Native | Code sharing with web, native performance |
-| **API Gateway** | Kong / AWS API Gateway | Battle-tested, plugin ecosystem |
-| **Backend Services** | Node.js (TypeScript) | Fast development, async I/O, large ecosystem |
-| **AI Service** | Python, FastAPI | ML ecosystem (scikit-learn, PyTorch, LangChain) |
-| **Primary Database** | PostgreSQL 16 | Reliable, JSONB support, excellent performance |
-| **Search** | Elasticsearch 8 | Full-text search, fuzzy matching, aggregations |
-| **Cache** | Redis 7 | Session management, pub/sub, real-time state |
-| **Analytics DB** | ClickHouse | Columnar storage, sub-second analytical queries |
-| **Vector DB** | Pinecone | Managed vector similarity search at scale |
-| **Event Bus** | Apache Kafka | Durable, ordered event streaming |
-| **Object Storage** | AWS S3 | Scalable file storage for resumes and documents |
-| **LLM** | Claude API (Anthropic) | State-of-the-art NLP for analysis and generation |
-| **Email** | SendGrid | Reliable transactional and campaign email |
-| **SMS** | Twilio | Global SMS delivery |
-| **Infrastructure** | AWS (ECS/EKS), Terraform | Scalable, IaC-managed cloud deployment |
-| **CI/CD** | GitHub Actions | Integrated with development workflow |
-| **Monitoring** | Datadog / Grafana | Full observability: metrics, logs, traces |
+| **Frontend** | React, TypeScript, TailwindCSS | UI moderna basada en componentes con tipado seguro |
+| **Movil** | React Native | Comparticion de codigo con web, rendimiento nativo |
+| **API Gateway** | Kong / AWS API Gateway | Probado en produccion, ecosistema de plugins |
+| **Servicios Backend** | Node.js (TypeScript) | Desarrollo rapido, I/O asincrono, gran ecosistema |
+| **Servicio de IA** | Python, FastAPI | Ecosistema ML (scikit-learn, PyTorch, LangChain) |
+| **Base de Datos Principal** | PostgreSQL 16 | Fiable, soporte JSONB, excelente rendimiento |
+| **Busqueda** | Elasticsearch 8 | Busqueda de texto completo, coincidencia difusa, agregaciones |
+| **Cache** | Redis 7 | Gestion de sesiones, pub/sub, estado en tiempo real |
+| **BD de Analitica** | ClickHouse | Almacenamiento columnar, consultas analiticas sub-segundo |
+| **Vector DB** | Pinecone | Busqueda de similitud vectorial gestionada a escala |
+| **Bus de Eventos** | Apache Kafka | Streaming de eventos duradero y ordenado |
+| **Almacenamiento de Objetos** | AWS S3 | Almacenamiento escalable de archivos para CVs y documentos |
+| **LLM** | Claude API (Anthropic) | NLP de ultima generacion para analisis y generacion |
+| **Email** | SendGrid | Email transaccional y de campanas fiable |
+| **SMS** | Twilio | Entrega de SMS global |
+| **Infraestructura** | AWS (ECS/EKS), Terraform | Despliegue cloud escalable, gestionado con IaC |
+| **CI/CD** | GitHub Actions | Integrado con el flujo de desarrollo |
+| **Monitorizacion** | Datadog / Grafana | Observabilidad completa: metricas, logs, trazas |
