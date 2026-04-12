@@ -103,7 +103,7 @@ Antes de invertir tiempo en el analisis completo del CV, LTI filtra candidatos m
 
 ## 3. Lean Canvas
 
-```
+```text
 +---------------------+---------------------+---------------------+---------------------+---------------------+
 |   PROBLEMA          |   SOLUCION          |   PROPUESTA DE      |  VENTAJA            |  SEGMENTOS DE       |
 |                     |                     |   VALOR UNICA       |  COMPETITIVA        |  CLIENTES           |

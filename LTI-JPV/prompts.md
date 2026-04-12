@@ -115,6 +115,23 @@
 
 ---
 
+## Prompt 11: Revision de Feedback de CodeRabbit
+
+> Puedes revisar el siguiente feedback de coderabbit siendo crítico y ver qué cosas tiene razón y cual es más discutible. No modifiques nada por ahora, simplemente revisa y propon cambios si crees necesario o argumenta porque no si crees que los cambios no son acertados.
+> [Se pego el feedback completo de CodeRabbit con 5 hallazgos]
+
+**Lo que hizo Claude**: Analizo los 5 hallazgos de CodeRabbit, valido la cardinalidad ER (correcto), PIPELINE_EVENT (correcto pero excesivo), language tag (trivial, correcto), compliance GDPR (valido pero fuera de alcance para V1), y ortografia (parcialmente correcto). Presento tabla resumen con veredicto y accion recomendada.
+
+---
+
+## Prompt 12: Aplicar Solo el Hallazgo 3
+
+> Solo el 3.
+
+**Lo que hizo Claude**: Aplico el cambio trivial de anadir `text` como language tag al bloque de codigo ASCII del Lean Canvas.
+
+---
+
 ## Decisiones de Diseno y Razonamiento
 
 Las siguientes decisiones clave se tomaron durante el proceso de diseno:
